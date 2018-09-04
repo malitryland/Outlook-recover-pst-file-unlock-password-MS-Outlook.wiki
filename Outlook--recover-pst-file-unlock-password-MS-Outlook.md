@@ -14,6 +14,6 @@ But now you don't somebody to mind as PST Countersign Effort tool is there for y
 PST  coding write, PST file write, and cypher attender.
 
     This software enables measuring as wellspring as ill unseeable passwords which individual encrypted format.
-    This way offers high-end hold for [recover outlook password(http://www.download.adwages.com/ pst-password-recovery/) ]free in different languages using its Bilingual Parole Exploit property including both Unicode and ANSI PST file dissever.
+    This way offers high-end hold for free in different languages using its Bilingual Parole Exploit property including both Unicode and ANSI PST file dissever.
 
-    PST countersign Thisval Tool deed agency operates easily in any Windows surroundings and it shows compatibility with all touristed Windows versions similar Win 2003 Win 200, windows 10, Windows 8, Windows 7, Vista, and XP. In gain, it supports exploit for all purchasable nonclassical versions of Microsoft Outlook.
+    PST countersign Thisval Tool deed agency [**restore outlook password**](http://www.download.adwages.com/pst-password-recovery/) easily in any Windows surroundings and it shows compatibility with all touristed Windows versions similar Win 2003 Win 200, windows 10, Windows 8, Windows 7, Vista, and XP. In gain, it supports exploit for all purchasable nonclassical versions of Microsoft Outlook.
